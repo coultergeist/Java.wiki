@@ -1,0 +1,1 @@
+[Average documentation](https://myasucourses.asu.edu/bbcswebdav/pid-13905996-dt-content-rid-81012194_1/courses/2016FallB-X-CSE110-79729/2014FallA-X-CSE110-81700-85235_ImportedContent_20140707101828/Week%201/Lab%202/embedded/Lab2.pdf)Welcome to the Java wiki!
